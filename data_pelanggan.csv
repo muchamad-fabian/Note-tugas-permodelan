@@ -1,0 +1,18 @@
+No,Kategori Pelanggan,Waktu Datang (menit),Waktu Layanan (menit),Dilayani Oleh,Mulai Dilayani (menit),Selesai Dilayani (menit),Waktu Menunggu (menit),Waktu Dalam Sistem (menit)
+1,Warga Umum (Fotokopi KTP/KK),0,8,Karyawan 1 (Mesin Fotokopi),0,8,0,8
+2,Siswa (Beli Buku Tulis & Pulpen),4,3,Karyawan 2 (Kasir ATK),4,7,0,3
+3,Siswa (Print & Jilid Makalah),9,9,Karyawan 1 (Printer 1 & Jilid),9,18,0,9
+4,Pedagang Pasar (Beli Nota & Lakban),13,2,Karyawan 2 (Kasir ATK),13,15,0,2
+5,Siswa (Beli Karton & Spidol),18,3,Karyawan 2 (Kasir ATK),18,21,0,3
+6,Warga Umum (Fotokopi Dokumen),28,6,Karyawan 1 (Mesin Fotokopi),28,34,0,6
+7,Siswa (Print Tugas Warna & Jilid),32,10,Karyawan 2 (Printer 2 & 3),32,42,0,10
+8,Siswa (Beli Pensil & Penggaris),37,2,Karyawan 1 (Kasir ATK),37,39,0,2
+9,Siswa (Print Tugas Sekolah),47,7,Karyawan 1 (Printer 1),47,54,0,7
+10,Siswa (Beli Map & Sampul Buku),55,4,Karyawan 2 (Kasir ATK),55,59,0,4
+11,Mahasiswa (Print Skripsi),60,15,Karyawan 1 (Printer 1),60,75,0,15
+12,Warga Umum (Fotokopi Ijazah),65,5,Karyawan 2 (Mesin Fotokopi),65,70,0,5
+13,Siswa (Beli Kertas HVS & Lem),70,3,Karyawan 1 (Kasir ATK),75,78,5,8
+14,Guru (Print & Fotokopi Soal Ujian),72,12,Karyawan 2 (Printer 2 & Fotokopi),72,84,0,12
+15,Siswa (Print Tugas Berwarna),80,8,Karyawan 1 (Printer 1),80,88,0,8
+16,Mahasiswa (Beli Amplop & Materai),85,2,Karyawan 2 (Kasir ATK),85,87,0,2
+17,Warga Umum (Fotokopi KK & Sertifikat),90,7,Karyawan 1 (Mesin Fotokopi),90,97,0,7
